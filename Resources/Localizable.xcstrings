@@ -1,0 +1,743 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%@ is already used by another app. Choose a different shortcut." : {
+
+    },
+    "%@ is used by another app, so Quick Paste has no shortcut. Pick another one in Settings." : {
+
+    },
+    "%@ quit unexpectedly and was reopened" : {
+
+    },
+    "%@ stopped responding, so it was restarted" : {
+
+    },
+    "%@. Your history is safe." : {
+
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "shouldTranslate" : false
+    },
+    "%lld (%lld pinned)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld (%2$lld pinned)"
+          }
+        }
+      }
+    },
+    "%lld characters" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld character"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld characters"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld files" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld file"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld files"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld items" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld item"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld lines" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld line"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lines"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld files no longer exist and were skipped." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld files no longer exist and were skipped."
+          }
+        }
+      }
+    },
+    "1 hour" : {
+
+    },
+    "1 minute" : {
+
+    },
+    "1,000 items" : {
+
+    },
+    "10 minutes" : {
+
+    },
+    "100 items" : {
+
+    },
+    "5,000 items" : {
+
+    },
+    "500 items" : {
+
+    },
+    "API keys, one-time codes and card numbers that apps don't mark as concealed are hidden in the list and deleted after this time. Pin one to keep it." : {
+
+    },
+    "Accessibility access" : {
+
+    },
+    "Actions" : {
+
+    },
+    "Add an app" : {
+
+    },
+    "Add an app…" : {
+
+    },
+    "All" : {
+
+    },
+    "All Items" : {
+
+    },
+    "Allow Pasting…" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Capture Copies" : {
+
+    },
+    "Capturing" : {
+
+    },
+    "Capturing is paused" : {
+
+    },
+    "Clear History" : {
+
+    },
+    "Clear History…" : {
+
+    },
+    "Clear clipboard history?" : {
+
+    },
+    "ClipStash" : {
+
+    },
+    "ClipStash quit unexpectedly twice right after starting, so capturing is paused. Your history is safe." : {
+
+    },
+    "Compact (5 clips)" : {
+
+    },
+    "Copied" : {
+
+    },
+    "Copied %lld items as one block. To paste them one by one, ClipStash needs Accessibility access." : {
+
+    },
+    "Copied as %@" : {
+
+    },
+    "Copied as plain text" : {
+
+    },
+    "Copied the text in this image" : {
+
+    },
+    "Copied. %@" : {
+
+    },
+    "Copied. Press ⌘V to paste it, or let ClipStash paste for you." : {
+
+    },
+    "Copy" : {
+
+    },
+    "Copy %lld Items as One Block" : {
+
+    },
+    "Copy (↩)" : {
+
+    },
+    "Copy As" : {
+
+    },
+    "Copy Clip" : {
+
+    },
+    "Copy Text from Image" : {
+
+    },
+    "Copy Without Pasting" : {
+
+    },
+    "Copy as Plain Text" : {
+
+    },
+    "Copy something and it will appear here." : {
+
+    },
+    "Couldn't copy the clip. %@" : {
+
+    },
+    "Couldn't copy. %@" : {
+
+    },
+    "Couldn't save a copied image" : {
+
+    },
+    "Couldn't save clipboard history" : {
+
+    },
+    "Cut" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete (⌘⌫)" : {
+
+    },
+    "Delete secrets after" : {
+
+    },
+    "Deleted" : {
+
+    },
+    "Disk usage" : {
+
+    },
+    "Dismiss" : {
+
+    },
+    "Done" : {
+
+    },
+    "Everything except pinned items will be deleted. This can't be undone." : {
+
+    },
+    "Everything you copy shows up here. Press %@ anywhere to paste from your history." : {
+
+    },
+    "Files" : {
+
+    },
+    "Finds clips that contain all the words you give, newest first." : {
+
+    },
+    "Find…" : {
+
+    },
+    "General" : {
+
+    },
+    "Get Latest Clip" : {
+
+    },
+    "Grant Access…" : {
+
+    },
+    "Granted" : {
+
+    },
+    "Hide Secret" : {
+
+    },
+    "Hide the secret (⇧⌘R)" : {
+
+    },
+    "History" : {
+
+    },
+    "How many recent and pinned clips the menu bar menu lists. Everything else is in Quick Paste." : {
+
+    },
+    "Ignore Next Copy" : {
+
+    },
+    "Ignore copies from these apps" : {
+
+    },
+    "Image" : {
+
+    },
+    "Image Missing" : {
+
+    },
+    "Images" : {
+
+    },
+    "Images can't be combined into one block of text." : {
+
+    },
+    "Images were left out." : {
+
+    },
+    "Item" : {
+
+    },
+    "Items" : {
+
+    },
+    "Items that apps mark as concealed, such as passwords from password managers, are never saved, whether or not the app is listed here." : {
+
+    },
+    "Keep up to" : {
+
+    },
+    "Large (15 clips)" : {
+
+    },
+    "Latest Clip" : {
+
+    },
+    "Launch at login" : {
+
+    },
+    "Library" : {
+
+    },
+    "Limit" : {
+
+    },
+    "Link" : {
+
+    },
+    "Link Without Tracking" : {
+
+    },
+    "Links" : {
+
+    },
+    "Menu Bar" : {
+
+    },
+    "Menu size" : {
+
+    },
+    "Missing" : {
+
+    },
+    "More" : {
+
+    },
+    "More actions" : {
+
+    },
+    "Name" : {
+
+    },
+    "Name for “%@”" : {
+
+    },
+    "Never" : {
+
+    },
+    "No Items" : {
+
+    },
+    "No Matches" : {
+
+    },
+    "No Selection" : {
+
+    },
+    "None of these files exist anymore." : {
+
+    },
+    "Not installed" : {
+
+    },
+    "Nothing Copied Yet" : {
+
+    },
+    "Nothing copied yet" : {
+
+    },
+    "Older" : {
+
+    },
+    "One per line" : {
+
+    },
+    "One-Line JSON" : {
+
+    },
+    "Open ClipStash" : {
+
+    },
+    "Open Link" : {
+
+    },
+    "Open Quick Paste" : {
+
+    },
+    "Opens the Quick Paste panel over the app you're using." : {
+
+    },
+    "Paste" : {
+
+    },
+    "Paste %lld Items in Order" : {
+
+    },
+    "Paste %lld in order" : {
+
+    },
+    "Paste As" : {
+
+    },
+    "Paste One per Line" : {
+
+    },
+    "Paste and Match Style" : {
+
+    },
+    "Paste as Plain Text" : {
+
+    },
+    "Paste into the active app after choosing an item" : {
+
+    },
+    "Pasting for you needs Accessibility access. Without it, the item is copied and you press ⌘V yourself." : {
+
+    },
+    "Pause Capturing" : {
+
+    },
+    "Pause capturing" : {
+
+    },
+    "Pause capturing (⌥⌘P)" : {
+
+    },
+    "Pause or Resume Capturing" : {
+
+    },
+    "Paused" : {
+
+    },
+    "Picked %lld for pasting in order" : {
+
+    },
+    "Pin" : {
+
+    },
+    "Pin (⌘P)" : {
+
+    },
+    "Pinned" : {
+
+    },
+    "Pinned items are never removed automatically." : {
+
+    },
+    "Plain text" : {
+
+    },
+    "Point here to show the secret" : {
+
+    },
+    "Position" : {
+
+    },
+    "Pretty JSON" : {
+
+    },
+    "Previous 30 Days" : {
+
+    },
+    "Previous 7 Days" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Puts a clip from your history back on the clipboard. 1 is the most recent." : {
+
+    },
+    "Quick Look" : {
+
+    },
+    "Quick Paste" : {
+
+    },
+    "Quick Paste (%@)" : {
+
+    },
+    "Quick Paste shortcut" : {
+
+    },
+    "Quit ClipStash" : {
+
+    },
+    "Recent" : {
+
+    },
+    "Remove the selected app" : {
+
+    },
+    "Rename" : {
+
+    },
+    "Rename Item" : {
+
+    },
+    "Rename…" : {
+
+    },
+    "Restore Defaults" : {
+
+    },
+    "Resume Capturing" : {
+
+    },
+    "Resume capturing (⌥⌘P)" : {
+
+    },
+    "Returns the most recent clip in your ClipStash history as text." : {
+
+    },
+    "Search Clipboard History" : {
+
+    },
+    "Search Clips" : {
+
+    },
+    "Search For" : {
+
+    },
+    "Search clipboard history" : {
+
+    },
+    "Search files" : {
+
+    },
+    "Search images" : {
+
+    },
+    "Search links" : {
+
+    },
+    "Search pinned" : {
+
+    },
+    "Search text" : {
+
+    },
+    "Select All" : {
+
+    },
+    "Select an item to preview it." : {
+
+    },
+    "Settings…" : {
+
+    },
+    "Show All %lld" : {
+
+    },
+    "Show Fewer" : {
+
+    },
+    "Show Secret" : {
+
+    },
+    "Show in Dock while a window is open" : {
+
+    },
+    "Show in Finder" : {
+
+    },
+    "Show the secret (⇧⌘R)" : {
+
+    },
+    "Source" : {
+
+    },
+    "Sources" : {
+
+    },
+    "Standard (10 clips)" : {
+
+    },
+    "Stops or restarts saving what you copy." : {
+
+    },
+    "Text" : {
+
+    },
+    "The name is shown in the list and can be searched. Leave it empty to remove it." : {
+
+    },
+    "There's no clip number %lld in your history." : {
+
+    },
+    "This file no longer exists." : {
+
+    },
+    "This image's file is missing from ClipStash's storage." : {
+
+    },
+    "Title Case" : {
+
+    },
+    "Today" : {
+
+    },
+    "Trimmed" : {
+
+    },
+    "Try a different search." : {
+
+    },
+    "Types" : {
+
+    },
+    "UPPERCASE" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Undo the delete (⌘Z)" : {
+
+    },
+    "Unlimited" : {
+
+    },
+    "Unpin" : {
+
+    },
+    "Unpin (⌘P)" : {
+
+    },
+    "While paused, nothing you copy is saved. Also in the menu bar menu (⌥⌘P)." : {
+
+    },
+    "Yesterday" : {
+
+    },
+    "Your clipboard history is empty." : {
+
+    },
+    "Your saved history couldn't be read, so ClipStash started a new one. The old file was kept as %@." : {
+
+    },
+    "deleted %@" : {
+
+    },
+    "lowercase" : {
+
+    },
+    "·" : {
+
+    },
+    "•••••••• Secret" : {
+
+    },
+    "↩ Save   esc Cancel" : {
+
+    },
+    "⌘%lld" : {
+      "shouldTranslate" : false
+    }
+  },
+  "version" : "1.0"
+}

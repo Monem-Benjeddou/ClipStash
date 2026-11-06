@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Clipboard board with three cut-out lines: a stack of saved clips. Even-odd fill punches the lines out. -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="
+    M 364 250 H 660 A 84 84 0 0 1 744 334 V 776 A 84 84 0 0 1 660 860 H 364 A 84 84 0 0 1 280 776 V 334 A 84 84 0 0 1 364 250 Z
+    M 388 452 H 636 A 26 26 0 0 1 636 504 H 388 A 26 26 0 0 1 388 452 Z
+    M 388 572 H 636 A 26 26 0 0 1 636 624 H 388 A 26 26 0 0 1 388 572 Z
+    M 388 692 H 548 A 26 26 0 0 1 548 744 H 388 A 26 26 0 0 1 388 692 Z"/>
+</svg>

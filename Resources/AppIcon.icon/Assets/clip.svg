@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- The clip, its own layer so it sits on the board as a separate piece of glass. -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="
+    M 432 196 H 592 A 48 48 0 0 1 640 244 V 324 A 40 40 0 0 1 600 364 H 424 A 40 40 0 0 1 384 324 V 244 A 48 48 0 0 1 432 196 Z
+    M 512 236 A 26 26 0 1 1 511.99 236 Z"/>
+</svg>
