@@ -128,7 +128,8 @@ final class QuickPanel: NSObject, NSWindowDelegate {
         // The SwiftUI view draws the rounded glass (or material); the window itself paints nothing.
         panel.isOpaque = false
         panel.backgroundColor = .clear
-        panel.hasShadow = true
+        // The glass has its own edge; the window's shadow would draw a square outline around its round corners.
+        panel.hasShadow = !usesLiquidGlass
         // Built once and kept: rebuilding the view tree on every ⇧⌘V made opening slower.
         panel.contentView = NSHostingView(rootView: QuickPanelView(state: state, store: store).environment(store))
         // Remembers the size you leave it at (the position is recalculated on every show).

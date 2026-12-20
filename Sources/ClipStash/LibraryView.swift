@@ -240,7 +240,8 @@ struct LibraryView: View {
     private func clipList(_ results: [ClipItem]) -> some View {
         let showSource: Bool = { if case .source = filter { return false } else { return true } }()
         return List(selection: $selection) {
-            ClipListRows(results: results, showSource: showSource).equatable()
+            // No .equatable() here: it turns all the rows into one list row, which can't be selected.
+            ClipListRows(results: results, showSource: showSource)
         }
         .contextMenu(forSelectionType: ClipItem.ID.self) { ids in
             if let item = ids.first.flatMap({ id in store.items.first { $0.id == id } }) {
