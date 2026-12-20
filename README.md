@@ -1,51 +1,83 @@
 # ClipStash
 
+**A private clipboard history for your Mac. Find anything you've copied and paste it again with one shortcut.**
+
 [![Build](https://github.com/Monem-Benjeddou/ClipStash/actions/workflows/build.yml/badge.svg)](https://github.com/Monem-Benjeddou/ClipStash/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/Monem-Benjeddou/ClipStash)](https://github.com/Monem-Benjeddou/ClipStash/releases/latest)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-lightgrey)
+![Apple Silicon and Intel](https://img.shields.io/badge/Mac-Apple%20Silicon%20%7C%20Intel-lightgrey)
 
-A clipboard history app for macOS. Search everything you've copied and paste it again from anywhere with one shortcut. It keeps everything on your Mac.
+Your Mac normally remembers only the last thing you copied. ClipStash remembers the rest: text, links, images and files, each with the app it came from. Press **⇧⌘V** in any app, type a word or two, and press Return to paste.
 
-![ClipStash's library window with history filtered by type and source app, and a preview of a copied code snippet](docs/screenshots/library.jpg)
+It has no account, no cloud sync and no analytics. Your history stays on your Mac.
 
-| Quick Paste (⇧⌘V) | |
-|---|---|
-| ![The Quick Paste panel with search, filters, and keyboard shortcuts](docs/screenshots/quick-paste.jpg) | Opens over any app. Type to search, use ↑↓ to choose an item, and press ↩ to paste it where you were working. |
+![The ClipStash library on macOS 26, with clips grouped by day, filters in the sidebar and a preview of a copied code snippet](docs/screenshots/library.jpg)
 
-## Why not just Spotlight's clipboard?
-
-macOS 26 keeps a short clipboard history in Spotlight. ClipStash is private by default (it skips passwords and deletes secrets on its own), keeps your history as long as you want, lets you pin and name things, and pastes several items in order.
+[Install](#install) · [Features](#features) · [Keyboard shortcuts](#keyboard-shortcuts) · [Privacy and security](#privacy-and-security) · [Reliability](#reliability) · [Build from source](#build-from-source) · [Help](#help)
 
 ## Features
 
-- **Quick Paste (⇧⌘V).** A Spotlight-style panel opens over any app. Type to search, press ↩ to paste. ⌘K shows every action with its shortcut.
-- **Paste several items in order.** ⌘-click or ⇧↑/⇧↓ to pick items, then ↩ pastes them one after another with Tab between them (good for forms and spreadsheets), or ⌥↩ with a new line.
-- **Paste as…** trimmed, a link without its tracking junk (`utm_`, `fbclid`, `si`…), upper or lower case, title case, pretty or one-line JSON.
-- **Secrets delete themselves.** API keys, one-time codes and card numbers that apps don't mark as concealed are hidden in lists and deleted after 10 minutes (change it in Settings › Privacy). Pin one to keep it.
-- **Finds text inside images.** Screenshots are searchable by the words in them, and you can copy that text. Recognition runs on your Mac.
-- **Named items.** Give a pinned item a name ("Home address") and search for it like a snippet.
-- **Library window.** Browse by type (Text, Links, Images, Files), by pinned items, or by the app you copied from. Each item has a full preview and Quick Look (Space).
-- **Keeps what you copy.** Plain and formatted text, links, images, and files, each with the app it came from. Copying the same thing again moves it to the top instead of creating a duplicate.
-- **Pinned items** are never removed automatically. Deletes can be undone with ⌘Z.
-- **Shortcuts actions.** Get Latest Clip, Search Clipboard History, Copy Clip, Pause or Resume Capturing, and Open Quick Paste, for the Shortcuts app and Spotlight. Clips that look like secrets are never handed to a shortcut.
-- **Liquid Glass on macOS 26** when built with the macOS 26 SDK. On macOS 14 and 15 it keeps the standard look.
-- **Lives in the menu bar.** Close the window and ClipStash leaves the Dock but keeps capturing; reopen it from the menu bar.
-- **Privacy.**
-  - Anything an app marks as concealed (passwords from password managers, per the [nspasteboard.org](http://nspasteboard.org) markers) is never saved.
-  - You can ignore specific apps entirely. Common password managers are ignored by default.
-  - You can pause capturing at any time (⌥⌘P), or skip just the next copy (**Ignore Next Copy** in the menu bar menu).
-  - Nothing leaves your Mac.
-- **Settings.**
-  - history size (100 items up to unlimited)
-  - the Quick Paste shortcut
-  - launch at login
-  - showing the app in the Dock while its window is open
-  - auto-paste
-  - the menu bar menu's size (Compact, Standard or Large: how many clips it lists and how wide it gets)
+### Paste without leaving your app
+
+![The Quick Paste panel in Liquid Glass, with a search field, type filters, a list of clips and a preview](docs/screenshots/quick-paste.jpg)
+
+- **Quick Paste (⇧⌘V)** opens over whatever you're doing. Search, pick a clip, and it's pasted where you were typing. ⌘K shows everything else you can do with a clip.
+- **Paste several clips in order.** Pick a few and ClipStash pastes them one after another, with Tab or a new line between them. Handy for forms and spreadsheets.
+- **Paste it the way you need it:** trimmed, in another letter case, as tidy or one-line JSON, or as a link without its tracking parameters.
+
+### Find things again
+
+- **Browse your library** by type, by pinned items or by source app, grouped by day. Press Space for Quick Look.
+- **Search the text inside images.** Text recognition runs on your Mac, and you can copy the text it finds.
+- **Pin and name** the things you use often, like an office address or a standard reply. Pinned clips are never removed automatically.
+- **No duplicates.** Copy the same thing again and it moves to the top. Deleted something by mistake? ⌘Z brings it back.
+
+### Fits in with your Mac
+
+- **Liquid Glass on macOS 26**, and the standard look on macOS 14 and 15.
+- **Lives in the menu bar.** Close the window and it keeps working.
+- **Works with Shortcuts and Spotlight:** get the latest clip, search your history, copy a clip, pause or resume capturing, or open Quick Paste.
+- **Adjustable.** Change the shortcut, history size, menu size, automatic pasting, Dock icon and launch at login in Settings.
+
+## Install
+
+ClipStash needs macOS 14 or later and runs on both Apple Silicon and Intel Macs.
+
+### While this repository is private
+
+You need access to the repository and the [GitHub CLI](https://cli.github.com), signed in with `gh auth login`. This downloads the latest release and checks it before unpacking:
+
+```sh
+gh release download -R Monem-Benjeddou/ClipStash -p 'ClipStash-mac.zip*'
+shasum -a 256 -c ClipStash-mac.zip.sha256 && ditto -x -k ClipStash-mac.zip .
+```
+
+Then move `ClipStash.app` to your Applications folder and open it.
+
+You can also download the zip from the [latest release](https://github.com/Monem-Benjeddou/ClipStash/releases/latest) in your browser.
+
+### If the repository is public
+
+One command installs ClipStash, and running it again updates it. It checks the download's checksum and signature first. You can [read the script](install.sh) before you run it.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Monem-Benjeddou/ClipStash/main/install.sh | bash
+```
+
+### The first time you open it
+
+ClipStash isn't notarized by Apple, so macOS may block the first launch if you downloaded it in a browser.
+
+- **macOS 15 or later:** close the warning, open **System Settings › Privacy & Security**, scroll down and click **Open Anyway**.
+- **macOS 14:** right-click the app, choose **Open**, then click **Open** again.
+
+To let ClipStash paste for you, allow **Accessibility** access in **Settings › General**. This is optional. Without it, choosing a clip copies it and you press ⌘V yourself.
 
 ## Keyboard shortcuts
 
-Every shortcut is also listed in the menus (the **Item** menu in the library, ⌘K in Quick Paste).
+You don't need to memorize these. They're also in the app's menus, and ⌘K lists them in Quick Paste.
+
+<details>
+<summary><strong>Show all shortcuts</strong></summary>
 
 **Quick Paste**
 
@@ -82,36 +114,31 @@ Every shortcut is also listed in the menus (the **Item** menu in the library, �
 
 **Menu bar menu:** ⌘1 to ⌘9 paste one of the recent items (5 by default; change the menu size in Settings › General).
 
-## Install
+</details>
 
-**Quickest:** paste this into Terminal. It downloads the latest release, checks its checksum and signature, and installs it into Applications without the "unidentified developer" warning ([read the script first](install.sh)):
+## Privacy and security
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/Monem-Benjeddou/ClipStash/main/install.sh | bash
-```
+| Question | Answer |
+|---|---|
+| Does anything leave my Mac? | No. The app contains no networking code. If you open a link from your history, it opens in your browser. |
+| Are passwords saved? | Not when the app you copy from marks them as concealed, as password managers commonly do (see [nspasteboard.org](http://nspasteboard.org)). Common password managers are also ignored by default. |
+| What about API keys and one-time codes? | Clips that look like API keys, one-time codes or card numbers are hidden in lists and deleted after 10 minutes. You can change the time, or pin one to keep it. They are never handed to Shortcuts. |
+| Can I keep an app out of my history? | Yes. Add it in **Settings › Privacy**. You can also pause capturing (⌥⌘P) or skip only the next copy from the menu bar. |
+| What permissions does it need? | Only Accessibility, and only if you want it to paste for you. |
+| Is the history encrypted? | ClipStash doesn't encrypt it. The files are protected by your Mac account, and by FileVault if it's turned on. |
 
-Run the same command again later to update.
+Secret detection works by recognizing common patterns, so it can miss some. For sensitive work, add the app to the ignore list or pause capturing.
 
-**Or install it yourself:**
+### Where your data lives
 
-1. Download `ClipStash-mac.zip` from the [latest release](https://github.com/Monem-Benjeddou/ClipStash/releases/latest) and unzip it.
-2. Move `ClipStash.app` to `/Applications`.
-3. Open it. ClipStash isn't notarized by Apple (that requires a paid developer account), so macOS blocks the first launch:
-   - **macOS 15 or later:** close the warning, open **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to ClipStash.
-   - **macOS 14:** right-click ClipStash.app, choose **Open**, then click **Open** again.
-   - **Or**, in Terminal: `xattr -dr com.apple.quarantine /Applications/ClipStash.app`
-4. Optional: to have ClipStash paste into the active app for you, grant **Accessibility** access in **Settings › General**. Without it, choosing an item copies it and you press ⌘V yourself.
-
-## Where your data lives
-
-Your history is stored in `~/Library/Application Support/ClipStash/`:
-
-- `history.json` holds the index and text.
-- `images/` holds copied images as PNG files.
-
-To delete everything, quit ClipStash and remove that folder.
+Everything is in `~/Library/Application Support/ClipStash/`: text and details in `history.json`, and copied images in `images/`. To erase it all, quit ClipStash and delete that folder.
 
 ## Reliability
+
+Your history should survive a crash, a full disk or a damaged file. In short: ClipStash reopens itself after a crash, saves in a way that can't leave a half-written file, and tells you when something goes wrong.
+
+<details>
+<summary><strong>Show the details</strong></summary>
 
 - **Crashes are caught, and ClipStash comes back.**
   - If ClipStash crashes (a runtime error, a memory error or an uncaught exception), it records what happened and reopens itself, then tells you it was reopened.
@@ -129,6 +156,8 @@ To delete everything, quit ClipStash and remove that folder.
   ```sh
   log stream --predicate 'subsystem == "dev.clipstash.ClipStash"'
   ```
+
+</details>
 
 ## Build from source
 
@@ -166,18 +195,17 @@ Run the tests with `swift test`.
 
 ## Releasing
 
-[`build.yml`](.github/workflows/build.yml) builds and verifies the universal app on every push and pull request. When you push a version tag, it also publishes a GitHub Release with `ClipStash-mac.zip` and its SHA-256 checksum:
+Every push and pull request is tested and built by [GitHub Actions](.github/workflows/build.yml). Pushing a version tag also publishes a release with the app and its SHA-256 checksum:
 
 ```sh
-git tag v1.1 && git push origin v1.1
+git tag v1.5 && git push origin v1.5
 ```
 
-To sign releases with your own certificate (for example, a Developer ID), add these repository secrets:
+To sign releases with your own certificate, add two repository secrets: `MAC_CERT_P12` (the `.p12` file, base64-encoded) and `MAC_CERT_PASSWORD`. Without them, releases are signed ad hoc, and macOS may ask for Accessibility access again after an update.
 
-- `MAC_CERT_P12`: the base64-encoded `.p12`
-- `MAC_CERT_PASSWORD`: its password
+## Help
 
-Without them, the build is signed ad hoc and the workflow shows a warning.
+Found a bug or have an idea? [Open an issue](https://github.com/Monem-Benjeddou/ClipStash/issues) with your macOS version, your ClipStash version and the steps to reproduce it. Please remove anything private from screenshots and logs first.
 
 ## License
 
